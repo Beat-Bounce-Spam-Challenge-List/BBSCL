@@ -96,6 +96,25 @@
             "link": "https://discord.com/channels/1489347852986748968/1564412293478092810",
             "percent": 100,
             "hz": 240
+        },
+        {
+            "user": "supermarcus10081",
+            "link": "https://youtu.be/HC4HvUO1X10",
+            "percent": 100,
+            "hz": 60,
+            "mobile": true
+        },
+        {
+            "user": "Cloud_GamingGT",
+            "link": "https://medal.tv/games/roblox/clips/nWk8wF722GjAkFPKK?invite=cr-MSxnaGksNTI2NDgyNzQ4",
+            "percent": 100,
+            "hz": 60
+        },
+        {
+            "user": "Mintzyn",
+            "link": "https://medal.tv/games/roblox/clips/nOMAnN1jxrt2jPMAX?invite=cr-MSw5NEMsNjAxOTM1NDM2",
+            "percent": 100,
+            "hz": 180
         }
     ]
 }

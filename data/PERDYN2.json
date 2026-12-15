@@ -121,6 +121,19 @@
             "link": "https://www.youtube.com/watch?v=kn0MfVagKcY",
             "percent": 100,
             "hz": 60
+        },
+        {
+            "user": "supermarcus10081",
+            "link": "https://youtu.be/HC4HvUO1X10",
+            "percent": 100,
+            "hz": 60,
+            "mobile": true
+        },
+        {
+            "user": "Mintzyn",
+            "link": "https://medal.tv/games/roblox/clips/nOMIUTkgtIRRvPflG?invite=cr-MSx2S3AsNjAxOTM1NDM2",
+            "percent": 100,
+            "hz": 180
         }
     ]
 }

@@ -7,5 +7,18 @@
     "verification": "https://youtu.be/fSwk6jIrIzw",
     "percentToQualify": 100,
     "fps": "60",
-    "records": []
+    "records": [
+        {
+            "user": "fwogrealbb",
+            "link": "https://youtu.be/MsPevKFWLMk",
+            "percent": 100,
+            "hz": 60
+        },
+        {
+            "user": "Mintzyn",
+            "link": "https://medal.tv/games/roblox/clips/nONREZ5xjTn2NNq2C?invite=cr-MSwyaGQsNjAxOTM1NDM2",
+            "percent": 100,
+            "hz": 60
+        }
+    ]
 }

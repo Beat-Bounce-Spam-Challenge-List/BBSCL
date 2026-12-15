@@ -32,6 +32,13 @@
             "percent": 100,
             "hz": 60,
             "mobile": true
+        },
+        {
+            "user": "Isko",
+            "link": "https://youtu.be/hxNGFziyt4Y",
+            "percent": 100,
+            "hz": 60,
+            "mobile": true
         }
     ]
 }

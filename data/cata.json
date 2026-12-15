@@ -74,6 +74,31 @@
             "percent": 100,
             "hz": 60,
             "mobile": true
+        },
+        {
+            "user": "zero",
+            "link": "https://medal.tv/games/roblox/clips/o8wjZobJ7CR3vR8Qt?invite=cr-MSw5NE8sNDYwOTIwOTg2",
+            "percent": 100,
+            "hz": 60
+        },
+        {
+            "user": "supermarcus10081",
+            "link": "https://youtu.be/HC4HvUO1X10",
+            "percent": 100,
+            "hz": 60,
+            "mobile": true
+        },
+        {
+            "user": "coolman",
+            "link": "https://youtu.be/lbgues3q2jk",
+            "percent": 100,
+            "hz": 60
+        },
+        {
+            "user": "Mintzyn",
+            "link": "https://medal.tv/games/roblox/clips/nTQFyV0nfH91LFg4e",
+            "percent": 100,
+            "hz": 60
         }
     ]
 }

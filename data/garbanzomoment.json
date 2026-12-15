@@ -43,6 +43,19 @@
             "link": "https://youtu.be/j94pKiKH8Ro",
             "percent": 100,
             "hz": 60
+        },
+        {
+            "user": "coolman",
+            "link": "https://youtu.be/dzisUXESnSE",
+            "percent": 100,
+            "hz": 60
+        },
+        {
+            "user": "supermarcus10081",
+            "link": "https://youtu.be/FOygTYdGuPU",
+            "percent": 100,
+            "hz": 60,
+            "mobile": true
         }
     ]
 }

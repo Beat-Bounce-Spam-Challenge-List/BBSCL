@@ -44,6 +44,37 @@
             "percent": 100,
             "hz": 60,
             "mobile": true
+        },
+        {
+            "user": "fwogrealbb",
+            "link": "https://youtu.be/MsPevKFWLMk",
+            "percent": 100,
+            "hz": 60
+        },
+        {
+            "user": "gluetheknotaddme",
+            "link": "https://youtu.be/Q5AVMtjrgLc",
+            "percent": 100,
+            "hz": 60,
+            "mobile": true
+        },
+        {
+            "user": "TopChleba1239",
+            "link": "https://medal.tv/games/roblox/clips/nP5GXsM4eSLVGvPEr?invite=cr-MSxBVEMsNDk3ODgzMzI3",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "ItzChristianSCA",
+            "link": "https://discord.com/channels/1489347852986748968/1573293645669474474",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "Mintzyn",
+            "link": "https://medal.tv/games/roblox/clips/nUb9iEcKgQSYEQgUx?invite=cr-MSxIdmYsNjAxOTM1NDM2",
+            "percent": 100,
+            "hz": 240
         }
     ]
 }

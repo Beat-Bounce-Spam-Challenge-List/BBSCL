@@ -227,6 +227,25 @@
             "link": "https://www.youtube.com/watch?v=TxYw4OfL18k",
             "percent": 100,
             "hz": 60
+        },
+        {
+            "user": "supermarcus10081",
+            "link": "https://youtu.be/HC4HvUO1X10",
+            "percent": 100,
+            "hz": 60,
+            "mobile": true
+        },
+        {
+            "user": "Nerosky2023",
+            "link": "https://youtu.be/y6yKTkPHQmE",
+            "percent": 100,
+            "hz": 60
+        },
+        {
+            "user": "Mintzyn",
+            "link": "https://medal.tv/games/roblox/clips/nOMHk6UlSPRfZVOga?invite=cr-MSxGTjgsNjAxOTM1NDM2",
+            "percent": 100,
+            "hz": 60
         }
     ]
 }

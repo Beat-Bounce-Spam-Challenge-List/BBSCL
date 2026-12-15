@@ -60,6 +60,18 @@
             "percent": 100,
             "hz": 60,
             "mobile": true
+        },
+        {
+            "user": "fwogrealbb",
+            "link": "https://youtu.be/CRCMQeY_jCE",
+            "percent": 100,
+            "hz": 60
+        },
+        {
+            "user": "Mintzyn",
+            "link": "https://medal.tv/games/roblox/clips/nTRcSeoNoNKABiFhR",
+            "percent": 100,
+            "hz": 240
         }
     ]
 }

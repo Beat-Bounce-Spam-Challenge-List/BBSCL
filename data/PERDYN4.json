@@ -8,5 +8,11 @@
     "percentToQualify": 100,
     "fps": "Any",
     "records": [
+        {
+            "user": "enzygmd",
+            "link": "https://youtu.be/G31W9okxNSM",
+            "percent": 100,
+            "hz": 240
+        }
     ]
 }

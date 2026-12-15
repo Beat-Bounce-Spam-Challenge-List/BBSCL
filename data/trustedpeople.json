@@ -27,6 +27,26 @@
             "link": "https://youtu.be/aVlx_jjvPKA?si=WhhLH684GhnZkDNC",
             "percent": 100,
             "hz": 60
+        },
+        {
+            "user": "coolman",
+            "link": "https://youtu.be/dzisUXESnSE",
+            "percent": 100,
+            "hz": 60
+        },
+        {
+            "user": "Isko",
+            "link": "https://youtu.be/kOxA84gc7bY",
+            "percent": 100,
+            "hz": 60,
+            "mobile": true
+        },
+        {
+            "user": "supermarcus10081",
+            "link": "https://youtu.be/J8fT5PD5Eyw",
+            "percent": 100,
+            "hz": 60,
+            "mobile": true
         }
     ]
 }
