@@ -129,9 +129,6 @@ export default {
                     <p>
                         Do not use secret routes or bug routes
                     </p>
-                    <p>
-                        Once a level falls onto the Legacy List, we accept records for it for 24 hours after it falls off, then afterwards we never accept records for said level
-                    </p>
                      <p>
                         You must beat a level on its listed FPS (E.G. if a level requires 120 FPS, beating it on 60 or 30 will not be considered a completion).
                     </p>

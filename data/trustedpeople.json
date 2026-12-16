@@ -47,6 +47,12 @@
             "percent": 100,
             "hz": 60,
             "mobile": true
+        },
+        {
+            "user": "acherom23",
+            "link": "https://youtu.be/2JdHjNKt4N4",
+            "percent": 100,
+            "hz": 60
         }
     ]
 }
